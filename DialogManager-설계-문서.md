@@ -49,7 +49,7 @@ Dialog System은 3계층으로 구성됩니다.
     (원하면 특정 레벨만 선택적으로 빌드 가능)
     
 
-![image.png](attachment:29f25b39-0bbe-40c8-a459-9deb3e0d8864:image.png)
+<img width="1314" height="776" alt="image" src="https://github.com/user-attachments/assets/6691aba9-be15-44e9-b918-803c4386a08a" />
 
 ### 🟢 트리를 사용한 이유
 
@@ -89,7 +89,12 @@ LogicalID는 “**지금 이 상황에서 어떤 대사를 가져와야 하는�
     **Widget/Flow/Data는 구조적으로 완전히 분리되어 독립적으로 동작합니다.**
     
 
-![image.png](attachment:c4bf640f-839d-4583-80f7-ffa893a86565:image.png)
+<img width="1010" height="750" alt="image" src="https://github.com/user-attachments/assets/8e078e9c-1ab2-4abf-ba68-450ea447ccf1" />
+
+---
+
+# 구현 예시
+[[Dialog를 활용한 튜토리얼 진행 및 맵 상호작용 구현]]
 
 ---
 
