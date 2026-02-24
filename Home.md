@@ -15,7 +15,7 @@
 - 김동민, 김가은, 송채린, 함신아
 ---
 ## 📂 기술 문서 목차
-- [[AI 설계 개발문서]]
+- [[AI 시스템 설계 문서]]
 - [[LoadingWorld]]
 - [[NetUIManager]]
 - [[DialogManager]]
