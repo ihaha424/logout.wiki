@@ -1,4 +1,5 @@
-<img width="344" height="194" alt="image" src="https://github.com/user-attachments/assets/fea5d3a8-681c-447a-b585-05215d2f998f" />
+
+![AI Navi](https://github.com/user-attachments/assets/81c2744d-d4bb-428e-927b-cb7965d4a04f)
 
 AI가 이동 중 문이나 장애물과 같은 환경 오브젝트를 만났을 때, 멈추거나 비정상적으로 우회하지 않고 **상황에 맞는 상호작용을 수행한 뒤 이동을 이어갈 수 있도록** NavLink와 GAS Ability를 결합한 시스템입니다.
 
