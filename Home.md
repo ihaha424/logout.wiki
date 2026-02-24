@@ -19,7 +19,3 @@
 - [[LoadingWorld System 설계 문서]]
 - [[NetUIManager 설계 문서]]
 - [[DialogManager 설계 문서]]
-- [[StikerSystem 설계 문서]]
----
-## 🗑️ 삭제된 컨텐츠
-- [[Puzzle 설계 문서]]
