@@ -4,8 +4,10 @@
 
 AI에게 입력이 주어지는 경우는 주로 Perception, Collision, Event Trigger 3가지입니다.
 입력으로 주어진 신호들은 Character과 Controller에서 우선순위 및 커스텀 로직에 맞게 정리 된 이후, 현 상태에 대한 데이터들을 Behaivor Tree의 Black Board로 전달하게 됩니다.
+
 ---
-## 이 과정에서 발생하는 문제점과 해결책
+
+## 이 과정에서 발생하는 문제점과 해결책  
 
 1. UE Perception은 “지속 감지”가 불가능
     
