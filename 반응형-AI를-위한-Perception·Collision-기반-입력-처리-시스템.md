@@ -1,5 +1,3 @@
-# 반응형 AI를 위한 Perception·Collision 기반 입력 처리 시스템 제작
-
 ## **입력(Input) – Perception + Custom Logic**
 
 <img width="987" height="443" alt="image" src="https://github.com/user-attachments/assets/ad831b83-f6c6-449d-9d7d-178eef908e40" />
