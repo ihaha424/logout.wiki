@@ -1,5 +1,5 @@
-🎮 LOG:OUT 개발 문서
-# [[Home]]
+# 🎮 LOG:OUT 개발 문서
+- [[Home]]
 ## 📂 기술 문서 목차
 - [[AI 시스템 설계 문서]]
   <details>  <summary>세부 목차</summary>
