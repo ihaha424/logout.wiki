@@ -1,7 +1,7 @@
 ## 기술 문서 목차
 - ### [[AI 시스템 설계 문서]]  
   <details>  <summary>세부 목차</summary>
-      [[입력 처리 시스템|(반응형 AI를 위한 Perception·Collision 기반 입력 처리 시스템)]]  <br>
+      [[입력 처리 시스템|반응형 AI를 위한 Perception·Collision 기반 입력 처리 시스템]]  <br>
       [[상태 판단 시스템|(AI 상태 제어를 위해 BehaviorTree)]]  <br>
       [[행동 모듈|(AI 행동을 모듈화하기 위한 GAS Ability)]]  <br>
       [[Animation|(상태·애니메이션 일관성을 위해 Game Ability Tag를 활용 ABP 동기화)]]  <br>
