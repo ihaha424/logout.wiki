@@ -1,5 +1,5 @@
-## 기술 문서 목차
-- ### [[Home]]
+# 기술 문서 목차
+- ## [[Home]]
 - ### [[AI 시스템 설계 문서]]  
   <details>  <summary>세부 목차</summary>
       [[입력 처리 시스템|반응형 AI를 위한 Perception·Collision 기반 입력 처리 시스템]]  <br>
