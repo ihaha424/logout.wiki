@@ -8,7 +8,6 @@ Flow는 **트리 기반 LogicalID 구조**로 관리하고, 콘텐츠(UI/Sound/T
 - DataTable만 수정해도 연출 변경 가능 → **유지보수 효율 크게 상승**
 - 다양한 스테이지 상황(튜토리얼, 구역 진입, 공통 트리거 등)에 쉽게 대응
 
-<img width="1314" height="776" alt="image" src="https://github.com/user-attachments/assets/bd931648-0077-45c2-a31c-2e75ed040361" />
 
 ---
 이 프로젝트에서는 다이얼로그 관련 로직이 기존에는 **필요 시 UI를 직접 띄우는 수준**에 머물러 있었고, 대사·트리거·연출 정보가 여러 Blueprint에 흩어져 있어 **데이터 수정·관리 난이도와 재사용성이 모두 낮은 상태**였습니다.
@@ -27,6 +26,9 @@ Flow는 **트리 기반 LogicalID 구조**로 관리하고, 콘텐츠(UI/Sound/T
 > 
 
 ---
+
+# 구현 예제
+[[대사·이벤트 흐름을 통합 관리하는 로컬 다이얼로그 시스템 구축]]
 
 # 구현 방법
 
@@ -89,7 +91,8 @@ LogicalID는 “**지금 이 상황에서 어떤 대사를 가져와야 하는�
     **Widget/Flow/Data는 구조적으로 완전히 분리되어 독립적으로 동작합니다.**
     
 
-<img width="1010" height="750" alt="image" src="https://github.com/user-attachments/assets/8e078e9c-1ab2-4abf-ba68-450ea447ccf1" />
+<img width="1010" height="750" alt="image" src="https://github.com/user-attachments/assets/4a73be03-6360-4662-9f4b-75a66be44e35" />
+
 
 ---
 
