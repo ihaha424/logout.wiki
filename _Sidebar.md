@@ -12,3 +12,6 @@
 - [[LoadingWorld System 설계 문서]]
 - [[NetUIManager 설계 문서]]
 - [[DialogManager 설계 문서]]
+  <details>  <summary>세부 목차</summary>
+    [[대사·이벤트 흐름을 통합 관리하는 로컬 다이얼로그 시스템 구축]]
+  </details>
